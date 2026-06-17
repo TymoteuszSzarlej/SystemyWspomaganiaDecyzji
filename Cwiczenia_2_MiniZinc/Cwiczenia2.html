@@ -1,0 +1,119 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+     "http://www.w3.org/TR/html4/transitional.dtd">
+<html>
+<head>
+
+  <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+  <title></title>
+  <meta name="generator" content="LibreOffice 26.2.3.2 (Linux)"/>
+  <meta name="author" content="Joanna Wyrobek"/>
+  <meta name="created" content="2013-01-27T09:14:16"/>
+  <meta name="changedby" content="Joanna Wyrobek"/>
+  <meta name="changed" content="2025-03-16T21:53:17"/>
+  <meta name="description" content="generated using python-pptx"/>
+  <meta name="AppVersion" content="16.0000"/>
+  <meta name="PresentationFormat" content="On-screen Show (4:3)"/>
+  <meta name="Slides" content="15"/>
+</head>
+<body>
+<h1>MiniZinc – Klasyczne Problemy Krok po Kroku</h1>
+<h2>Hetmany, Kolorowanie grafu, Sudoku, Magiczna seria</h2>
+<h2>Z przykładami i ilustracjami</h2>
+<h1 style="page-break-before:always; ">Problem hetmanów (N-Queens Problem)</h1>
+<ul>
+<li>Cel: Rozmieścić N=8 hetmanów na szachownicy N×N tak, aby się nie atakowały.</li>
+<li>Ograniczenia:</li>
+<li>- Każdy hetman w osobnym wierszu i kolumnie.</li>
+<li>- Brak ataku po przekątnych (różne sumy i różne różnice wiersz+kolumna).</li>
+<li>Przykład dla N=4:</li>
+<li>. H . .</li>
+<li>. . . H</li>
+<li>H . . .</li>
+<li>. . H .</li>
+</ul>
+<h1 style="page-break-before:always; ">Ilustracja</h1>
+<h1 style="page-break-before:always; ">Poprawne rozwiązania dla n=8</h1>
+<h1 style="page-break-before:always; ">Kolorowanie grafu (Graph Coloring)</h1>
+<ul>
+<li>Cel: Pokolorować wierzchołki grafu, aby sąsiadujące miały różne kolory, przy minimalnej liczbie kolorów. Przyjmij, że każdy wierzchołek jest połączony z każdym (czyli jeżeli masz N wierzchołków to masz NxN krawędzi).</li>
+<li>Ograniczenia:</li>
+<li>- Jeśli istnieje krawędź między i a j, to kolor(i) ≠ kolor(j).</li>
+<li>Przykład:</li>
+<li>Graf:</li>
+<li>A -- B</li>
+<li>|    |</li>
+<li>C -- D</li>
+<li>Kolory: A=1, B=2, C=2, D=1 (min. 2 kolory)</li>
+</ul>
+<h1 style="page-break-before:always; ">Ilustracja</h1>
+<h1 style="page-break-before:always; ">Sudoku (Rozwiązywanie Sudoku 9x9)</h1>
+<ul>
+<li>Cel: Uzupełnić planszę 9x9 tak, by w każdym wierszu, kolumnie i bloku 3x3 liczby 1-9 wystąpiły bez powtórzeń.</li>
+<li>Ograniczenia:</li>
+<li>- Każdy wiersz: wszystkie liczby różne.</li>
+<li>- Każda kolumna: wszystkie liczby różne.</li>
+<li>- Każdy blok 3x3: wszystkie liczby różne.</li>
+<li>Przykład:</li>
+<li>Wiersz: 5 3 . . 7 . . . .</li>
+<li>Cel: Uzupełnić '.' zgodnie z zasadami.</li>
+</ul>
+<h1 style="page-break-before:always; ">Ilustracja</h1>
+<h1 style="page-break-before:always; ">Magiczna seria</h1>
+<h2><b>Magiczna seria</b> to taki <b>ciąg liczb</b>, które:</h2>
+<ul>
+<li>są <b>różne</b> (każda liczba inna),</li>
+<li>po dodaniu dają <b>konkretną sumę</b> — tzw. <b>stałą magiczną</b> (czyli sumę, która powinna wyjść w wierszu, kolumnie czy przekątnej magicznego kwadratu).</li>
+</ul>
+<h1 style="page-break-before:always; ">Magiczna seria</h1>
+<h2>Wyobraź sobie <b>magiczny kwadrat 3x3</b>, czyli kwadrat wypełniony liczbami od 1 do 9, gdzie suma liczb w każdym wierszu, kolumnie i przekątnej jest taka sama.</h2>
+<ul>
+<li>Dla <b>3x3</b> ta stała magiczna to <b>15</b>, bo:</li>
+<h2>	3×(9+1)/2= 15 </h2>
+<h2><b>Przykład magicznej serii dla 3x3:</b></h2>
+<li><b>[2, 7, 6]</b> — te trzy liczby dodają się do 15, więc to jest <b>jedna seria</b>.</li>
+<li>Tak samo np. <b>[8, 1, 6]</b> — to też jest seria, bo suma = 15.</li>
+<li><b>Wszystkich takich serii dla 3x3</b> jest 8, bo każdy wiersz, kolumna i przekątna daje nam taką sumę.</li>
+</ul>
+<h1 style="page-break-before:always; ">Ilustracja</h1>
+<h1 style="page-break-before:always; ">Magiczna seria</h1>
+<ul>
+<li>Magiczne serie pomagają budować magiczne kwadraty i inne bardziej skomplikowane figury (np. magiczne sześciany — 3D).</li>
+<li>Zamiast układać cały kwadrat, można zacząć od szukania takich serii — to jak szukanie puzzli, które później można połączyć w całość.</li>
+<li>Czy to tylko dla 3x3?</li>
+<li>Nie!</li>
+<li>    Dla większych kwadratów (np. 4x4, 5x5, ...) magiczne serie są dłuższe.</li>
+<li>    Np. dla 4x4 musisz znaleźć 4 liczby, które razem dadzą odpowiednią sumę.</li>
+</ul>
+<h1 style="page-break-before:always; ">Magiczna seria</h1>
+<ul>
+<li>Dla małych kwadratów (np. 2x2, 3x3) można policzyć ręcznie.</li>
+<li>Dla większych — bardzo dużo!</li>
+<li>Ludzie próbowali policzyć ile ich jest np. dla 7x7, 36x36, a nawet do 1000x1000!</li>
+<li>To trudne zadanie, dlatego wielu matematyków i informatyków bada, jak szybko i sprytnie znaleźć te serie.</li>
+</ul>
+<h1 style="page-break-before:always; ">Magiczna seria (Magic Series)</h1>
+<ul>
+<li>Twoim zadaniem jest znaleźć ciąg liczb, tzw. magiczną serię, o zadanej długości len, który spełnia następujące warunki:</li>
+<li>    Każda liczba w ciągu oznacza, ile razy pojawia się dana wartość w całym ciągu.</li>
+<li>    Liczby w ciągu mogą się powtarzać, ale muszą być zgodne z tym, co same &quot;mówią&quot; o sobie.</li>
+<li>    Liczby w ciągu są całkowite i mieszczą się w zakresie od 0 do len.</li>
+<li>Jeśli na pozycji i w ciągu stoi liczba x, to oznacza, że liczba i-1 występuje w tym ciągu dokładnie x razy.</li>
+<li>Czyli:</li>
+<li>    na pozycji 1 (pierwszy element ciągu) stoi liczba, która mówi, ile razy występuje liczba 0 w tym ciągu,</li>
+<li>    na pozycji 2 stoi liczba, która mówi, ile razy występuje liczba 1,</li>
+<li>    itd.</li>
+<li>[1, 2, 1, 0]</li>
+</ul>
+<h1 style="page-break-before:always; ">Magiczna seria (Magic Series)</h1>
+<ul>
+<li>[1, 2, 1, 0]</li>
+<li>Dlaczego?</li>
+<li>    1 na pierwszej pozycji mówi: liczba 0 występuje 1 raz — zgadza się.</li>
+<li>    2 na drugiej pozycji mówi: liczba 1 występuje 2 razy — zgadza się.</li>
+<li>    1 na trzeciej pozycji mówi: liczba 2 występuje 1 raz — zgadza się.</li>
+<li>    0 na czwartej pozycji mówi: liczba 3 występuje 0 razy — zgadza się.</li>
+<li>Cel:</li>
+<li>Znaleźć taki ciąg o długości len, który spełnia podane wyżej warunki.</li>
+</ul>
+</body>
+</html>
